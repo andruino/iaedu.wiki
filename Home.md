@@ -3,4 +3,6 @@ IA en Lenguas
 1. https://languagetool.org/
 2. https://community.languagetool.org/ruleEditor2/
 3. http://sistema-artext.com/#generos
-4. 
+4. http://nlp.lsi.upc.edu/freeling/demo/demo.php
+5. http://corenlp.stanford.edu/
+6. https://books.google.com/ngrams/
