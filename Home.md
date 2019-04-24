@@ -13,3 +13,4 @@ IA en Lenguas
 11. https://demo.allennlp.org/reading-comprehension
 12. https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/
 13. https://www.um.es/web/vic-estudios/contenido/grados/preinscripcion
+13. http://www.rtve.es/alacarta/videos/telediario/td2-aura-260218/4494739/
