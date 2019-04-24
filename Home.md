@@ -15,3 +15,5 @@ IA en Lenguas
 13. https://www.um.es/web/vic-estudios/contenido/grados/preinscripcion
 14. http://www.rtve.es/alacarta/videos/telediario/td2-aura-260218/4494739/
 15. https://www.youtube.com/watch?v=XMJ8VxgUzTc
+16. https://languagelearningwithnetflix.com/
+17. http://exelearning.net/caracteristicas/
