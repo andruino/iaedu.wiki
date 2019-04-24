@@ -6,5 +6,5 @@ IA en Lenguas
 4. http://nlp.lsi.upc.edu/freeling/demo/demo.php
 5. http://corenlp.stanford.edu/
 6. https://books.google.com/ngrams/
-7. http://corpus.rae.es/creanet.html
-8. 
+7. http://corpus.rae.es/creanet.html http://corpus.rae.es/cordenet.html
+8. https://clarifai.com/demo
