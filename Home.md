@@ -8,3 +8,5 @@ IA en Lenguas
 6. https://books.google.com/ngrams/
 7. http://corpus.rae.es/creanet.html http://corpus.rae.es/cordenet.html
 8. https://clarifai.com/demo
+9. https://docs.google.com
+10. https://cloud.google.com/text-to-speech/
