@@ -18,3 +18,5 @@ IA en Lenguas
 16. https://languagelearningwithnetflix.com/
 17. http://exelearning.net/caracteristicas/
 18. https://play.google.com/store/apps/details?id=appinventor.ai_floprod248.Refranero_CdEB
+19. https://www.intellimetric.com/direct/#sp-overview
+20. https://www.scmp.com/news/china/society/article/2147833/chinas-schools-are-quietly-using-ai-mark-students-essays-do
