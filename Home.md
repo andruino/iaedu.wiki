@@ -1,8 +1,11 @@
 TIC en Lenguas
 
 T1. [Lyrics Training](https://lyricstraining.com/)
-T2.
-T3.
+
+T2. [Language Reactor](https://www.languagereactor.com/)
+
+T3. [Programa de lengua y cultura portuguesa](https://www.educacionyfp.gob.es/mc/lengua-cultura-portuguesas/programa.html)
+
 T4.
 
 IA en Lenguas
