@@ -6,7 +6,15 @@ T2. [Language Reactor](https://www.languagereactor.com/)
 
 T3. [Programa de lengua y cultura portuguesa](https://www.educacionyfp.gob.es/mc/lengua-cultura-portuguesas/programa.html)
 
-T4. [Etwinning](https://school-education.ec.europa.eu/pt/etwinning)
+T4: Programa Saramago Andalucía (Secundaria)
+
+T5: Programa de Portugués en Extremadura (Secundaria)
+
+T6: Programa de Portugués en Galicia (Secundaria y FP)
+
+T7: Aprox. 20% de [Escuelas de Idioma en toda España](https://www.educacionyfp.gob.es/en/dam/jcr:4d2c87b3-c408-4e3a-808d-c9d4c918d76a/listado-eoi-espa-a-accesible.pdf) imparte portugués (adultos)
+
+T8. [Etwinning](https://school-education.ec.europa.eu/pt/etwinning)
 
 IA en Lenguas
 
