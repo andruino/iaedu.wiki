@@ -1,3 +1,10 @@
+TIC en Lenguas
+
+T1. [Lyrics Training](https://lyricstraining.com/)
+T2.
+T3.
+T4.
+
 IA en Lenguas
 
 1. https://languagetool.org/
