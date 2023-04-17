@@ -6,9 +6,9 @@ T2. [Language Reactor](https://www.languagereactor.com/)
 
 T3. [Programa de lengua y cultura portuguesa](https://www.educacionyfp.gob.es/mc/lengua-cultura-portuguesas/programa.html)
 
-T4: Programa Saramago Andalucía (Secundaria)
+T4: [Programa Saramago Andalucía (Secundaria)] (https://www.juntadeandalucia.es/educacion/portals/web/plurilinguismo/programa-jose-saramago)
 
-T5: Programa de Portugués en Extremadura (Secundaria)
+T5: Programa de Portugués en Extremadura (Primaria y Secundaria) (https://www.educarex.es/plurilinguismo/tercera-lengua-extranjera-secundaria.html)
 
 T6: Programa de Portugués en Galicia (Secundaria y FP)
 
