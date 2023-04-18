@@ -1,4 +1,4 @@
-TIC en Lenguas
+# TIC en Lenguas
 
 T1. [Lyrics Training](https://lyricstraining.com/)
 
@@ -16,7 +16,7 @@ T7: Aprox. 20% de [Escuelas de Idioma en toda España](https://www.educacionyfp.
 
 T8. [Etwinning](https://school-education.ec.europa.eu/pt/etwinning)
 
-IA en Lenguas
+# IA en Lenguas
 
 1. https://languagetool.org/
 2. https://community.languagetool.org/ruleEditor2/
