@@ -50,7 +50,9 @@ IA0. [Refranero Paco López para Android](https://play.google.com/store/apps/det
 
 15.[Azure analisis de textos](https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/)
 
+16. [Escribir con transformer] (https://transformer.huggingface.co/)
 
+17. [ChatGPT] (https://chat.openai.com/)
 
 
 
