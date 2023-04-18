@@ -28,13 +28,14 @@ T8. [Etwinning](https://school-education.ec.europa.eu/pt/etwinning)
 7. [CORENLP] (http://corenlp.stanford.edu/)
 8. [LINGUAKIT (UDC)] (https://linguakit.com/es/)
 9. [Deep Learning con imágenes] (https://clarifai.com/demo)
-10.[ASR/Comprensión oral con Google DOCS] (https://docs.google.com)
-11.[ASR/Comprensión oral con Whisper OpenAI] (https://huggingface.co/spaces/openai/whisper)  
+10.[ASR con Google DOCS] (https://docs.google.com)
+11.[ASR con Whisper OpenAI] (https://huggingface.co/spaces/openai/whisper)  
+12.[TTS] (https://cloud.google.com/text-to-speech/)
+13.[Perusall] (https://www.perusall.com/)
+14.[ALLENNLP] (https://demo.allennlp.org/reading-comprehension)
+15.[Azure analisis de textos] https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/
 
 
-11. https://cloud.google.com/text-to-speech/
-12. https://demo.allennlp.org/reading-comprehension
-13. https://azure.microsoft.com/en-us/services/cognitive-services/text-analytics/
 14. https://www.um.es/web/vic-estudios/contenido/grados/preinscripcion
 15. http://www.rtve.es/alacarta/videos/telediario/td2-aura-260218/4494739/
 16. https://www.youtube.com/watch?v=XMJ8VxgUzTc (GTP2)
